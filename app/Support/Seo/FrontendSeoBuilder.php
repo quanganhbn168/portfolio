@@ -89,8 +89,7 @@ class FrontendSeoBuilder
             description: (string) $profile['seo_description'],
             canonical: $canonical,
             schema: $schema,
-            image: (string) $profile['og_image_url'],
-            useDefaultImage: false,
+            image: $profile['og_image_url'] ?: null,
         );
     }
 
@@ -118,12 +117,11 @@ class FrontendSeoBuilder
             title: (string) $profile['seo_title'],
             description: (string) $profile['seo_description'],
             canonical: $canonical,
-            image: (string) $profile['og_image_url'],
+            image: $profile['og_image_url'] ?: null,
             schema: [
                 $this->organizationSchema(),
                 $this->webPageSchema($canonical, (string) $profile['seo_title'], (string) $profile['seo_description']),
             ],
-            useDefaultImage: false,
         );
     }
 
@@ -207,10 +205,9 @@ class FrontendSeoBuilder
         string $type = 'website',
         array $schema = [],
         string $robots = self::INDEX_ROBOTS,
-        bool $useDefaultImage = true,
     ): array {
         $description = $this->description($description);
-        $image = $image ?: ($useDefaultImage ? $this->defaultImageUrl() : null);
+        $image = $image ?: $this->defaultImageUrl();
 
         return [
             'title' => $title,

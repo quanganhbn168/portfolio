@@ -49,7 +49,8 @@ final class SystemPageProfileResolver
             'excerpt' => $page->excerpt,
             'seo_title' => $page->seo_title,
             'seo_description' => $page->seo_description,
-            'og_image_url' => MediaUrl::versioned($ogImage) ?: url('images/no-image.png'),
+            // Rỗng khi trang chưa chọn ảnh riêng: SEO sẽ dùng "Ảnh Open Graph mặc định" trong cài đặt.
+            'og_image_url' => MediaUrl::versioned($ogImage) ?: null,
             // banner_url có phương án dự phòng về banner chung; own_banner_url chỉ là banner đã chọn riêng cho trang.
             'banner_url' => MediaUrl::banner($banner) ?: MediaUrl::defaultBanner(),
             'own_banner_url' => MediaUrl::banner($banner),
