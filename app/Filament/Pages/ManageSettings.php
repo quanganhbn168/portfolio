@@ -136,7 +136,8 @@ class ManageSettings extends Page
             'robots_block_all' => $crawl->robots_block_all,
             'robots_disallow' => $crawl->robots_disallow,
             'robots_extra' => $crawl->robots_extra,
-            'sitemap_sections' => $crawl->sitemap_sections,
+            // Bản cài đặt cũ còn lưu các nhóm đã bỏ (solutions, products...); chỉ nạp nhóm còn tồn tại.
+            'sitemap_sections' => array_values(array_intersect($crawl->sitemap_sections, array_keys(CrawlSettings::SITEMAP_SECTIONS))),
         ]);
     }
 
