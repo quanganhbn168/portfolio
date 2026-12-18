@@ -1,0 +1,1597 @@
+[
+    {
+        "category": "Du lịch - Dịch vụ",
+        "image": "camkhetravel.webp",
+        "title": "Website dịch vụ xe và hành trình du lịch CamKheTravel",
+        "client_name": "CamKheTravel",
+        "industry": "Du lịch - vận tải",
+        "excerpt": "Website giới thiệu dịch vụ xe, đội xe, xe cưới và nhận yêu cầu báo giá chuyến đi.",
+        "body": "<p>Website giới thiệu dịch vụ xe và hành trình du lịch tại Phú Thọ, đặt trọng tâm vào việc nhận yêu cầu chuyến đi riêng và xe cưới.</p>",
+        "website_url": "https://camkhetravel.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 80,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ và đội xe",
+                        "description": "Trang giới thiệu từng dịch vụ và các dòng xe."
+                    },
+                    {
+                        "title": "Xe cưới",
+                        "description": "Mục riêng cho dịch vụ xe cưới."
+                    },
+                    {
+                        "title": "Biểu mẫu chuyến đi",
+                        "description": "Nhập điểm đón, điểm đến, ngày đi và số khách để nhận báo giá."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero kèm biểu mẫu chuyến đi ngay đầu trang để khách gửi yêu cầu nhanh."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Du lịch - Dịch vụ",
+        "image": "xeghepcamkhexanh.webp",
+        "title": "Website xe ghép Cẩm Khê Xanh",
+        "client_name": "Xe Ghép Cẩm Khê Xanh",
+        "industry": "Vận tải hành khách",
+        "excerpt": "Website giới thiệu tuyến xe ghép Hà Nội - Việt Trì - Cẩm Khê - Yên Lập, có bảng giá, so sánh và nút gọi đặt xe.",
+        "body": "<p>Website một trang bán dịch vụ xe ghép tuyến Hà Nội - Việt Trì - Cẩm Khê - Yên Lập, nhấn mạnh gọi điện và chat Zalo để đặt xe.</p>",
+        "website_url": "https://xeghepcamkhexanh.com/",
+        "technologies": "Laravel 11, Livewire 3, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 90,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Giới thiệu và so sánh",
+                        "description": "Trình bày dịch vụ và so sánh với các lựa chọn khác."
+                    },
+                    {
+                        "title": "Bảng giá",
+                        "description": "Bảng giá theo tuyến."
+                    },
+                    {
+                        "title": "Hỏi đáp",
+                        "description": "Mục câu hỏi thường gặp."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Nút gọi và chat Zalo cố định, luôn nằm trong tầm tay khách."
+                    },
+                    {
+                        "text": "Trang quản trị dùng Livewire và Blade."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "cnetpos.webp",
+        "title": "Website giải pháp POS, camera và hạ tầng công nghệ CNETPOS",
+        "client_name": "CNETPOS",
+        "industry": "Công nghệ - thiết bị",
+        "excerpt": "Website doanh nghiệp giới thiệu giải pháp, dịch vụ, dự án và sản phẩm, có tra cứu bảo hành và hai ngôn ngữ.",
+        "body": "<p>Website doanh nghiệp của CNETPOS: giải pháp POS, camera và hạ tầng mạng cho doanh nghiệp, kèm danh mục sản phẩm và tin tức.</p>",
+        "website_url": "https://cnetpos.vn/",
+        "technologies": "Laravel 11, Filament 5, Tailwind CSS 4, Bootstrap 5, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 100,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Giải pháp, dịch vụ, dự án",
+                        "description": "Các mục giới thiệu năng lực của công ty."
+                    },
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục thiết bị POS, camera, mạng, thiết bị văn phòng."
+                    },
+                    {
+                        "title": "Tra cứu bảo hành",
+                        "description": "Khách tự tra thông tin bảo hành."
+                    },
+                    {
+                        "title": "Hai ngôn ngữ",
+                        "description": "Chuyển đổi giữa các ngôn ngữ."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu và dải logo đối tác ngay trang chủ."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "alaviafruits.webp",
+        "title": "Website bán trái cây Alavia Fruits",
+        "client_name": "Alavia Fruits",
+        "industry": "Thực phẩm - trái cây",
+        "excerpt": "Website bán trái cây và giỏ quà, có giỏ hàng, tài khoản khách và tra cứu đơn hàng.",
+        "body": "<p>Website bán trái cây và giỏ quà theo cân, theo hộp hoặc theo khay, có thanh toán khi nhận hàng.</p>",
+        "website_url": "https://alaviafruits.vn/",
+        "technologies": "Laravel 11, Filament 4, Tailwind CSS 3, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 110,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục trái cây và giỏ quà biếu tặng."
+                    },
+                    {
+                        "title": "Giỏ hàng và tài khoản",
+                        "description": "Khách đăng nhập, thêm vào giỏ và đặt hàng."
+                    },
+                    {
+                        "title": "Tra cứu đơn hàng",
+                        "description": "Theo dõi đơn đã đặt."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Thông báo rõ chính sách nhận hàng rồi trả tiền, giờ mở cửa và hotline ngay dưới banner."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "rheaskinlab.webp",
+        "title": "Website bán dược mỹ phẩm RHEA SKINLAB",
+        "client_name": "RHEA SKINLAB",
+        "industry": "Dược mỹ phẩm",
+        "excerpt": "Website thương mại điện tử dược mỹ phẩm chính hãng với danh mục sản phẩm, tìm kiếm, yêu thích, giỏ hàng và flash sale.",
+        "body": "<p>Website thương mại điện tử dược mỹ phẩm chính hãng với danh mục sản phẩm, tìm kiếm, yêu thích, giỏ hàng và flash sale.</p>",
+        "website_url": "https://rheaskinlab.com/",
+        "technologies": "Laravel 12, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 120,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Danh mục sản phẩm",
+                        "description": "Menu danh mục và trang sản phẩm."
+                    },
+                    {
+                        "title": "Tìm kiếm",
+                        "description": "Ô tìm kiếm ngay trên đầu trang."
+                    },
+                    {
+                        "title": "Yêu thích và giỏ hàng",
+                        "description": "Lưu sản phẩm yêu thích, đặt hàng."
+                    },
+                    {
+                        "title": "Flash sale",
+                        "description": "Mục khuyến mãi theo thời điểm."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu giới thiệu sản phẩm nổi bật."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "thtmedia.webp",
+        "title": "Website công ty truyền thông THT Media",
+        "client_name": "THT Media",
+        "industry": "Truyền thông - quảng cáo",
+        "excerpt": "Website giới thiệu dịch vụ sản xuất TVC, phim doanh nghiệp, media sự kiện và truyền thông quảng cáo.",
+        "body": "<p>Website công ty truyền thông THT Media: sản xuất TVC, phim doanh nghiệp, dịch vụ media sự kiện, truyền thông quảng cáo và khoá học nhiếp ảnh.</p>",
+        "website_url": "https://thtmedia.com.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 130,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "TVC và phim doanh nghiệp",
+                        "description": "Mục giới thiệu dịch vụ sản xuất phim."
+                    },
+                    {
+                        "title": "Media và sự kiện",
+                        "description": "Mục dịch vụ media, sự kiện."
+                    },
+                    {
+                        "title": "Khoá học",
+                        "description": "Khoá học nhiếp ảnh thực chiến."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero video giới thiệu đội ngũ ngay trang chủ."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "saman.webp",
+        "title": "Website máy nén khí Saman",
+        "client_name": "Công ty TNHH Máy móc Saman",
+        "industry": "Máy công nghiệp",
+        "excerpt": "Website giới thiệu danh mục máy nén khí, thiết bị làm sạch khí, tin tức và tuyển đại lý, có ba ngôn ngữ.",
+        "body": "<p>Website giới thiệu máy nén khí Saman: nhiều dòng máy, thiết bị làm sạch khí, mục tuyển đại lý, hỗ trợ ba ngôn ngữ Việt, Anh, Trung.</p>",
+        "website_url": "https://maynenkhi-saman.vn/",
+        "technologies": "Laravel 11, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 140,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Danh mục máy",
+                        "description": "Máy nén khí trục vít, không dầu, di động, tích hợp, máy tạo khí nito."
+                    },
+                    {
+                        "title": "Thiết bị khác",
+                        "description": "Thiết bị làm sạch không khí và hàng đặt theo yêu cầu."
+                    },
+                    {
+                        "title": "Ba ngôn ngữ",
+                        "description": "Việt, Anh, Trung."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Menu nhiều cấp theo từng dòng sản phẩm để khách tìm đúng loại máy."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "dauviet.webp",
+        "title": "Website thực phẩm đậu nành Đậu Việt",
+        "client_name": "Công ty TNHH Đầu tư Đậu Việt",
+        "industry": "Thực phẩm",
+        "excerpt": "Website giới thiệu nhà sản xuất đậu hũ, nước đậu và sản phẩm từ đậu nành, có form yêu cầu báo giá.",
+        "body": "<p>Website giới thiệu nhà sản xuất thực phẩm đậu nành tươi: đậu hũ, nước đậu, váng đậu, phục vụ gia đình, quán ăn, bếp ăn công nghiệp và đại lý.</p>",
+        "website_url": "https://dauvietinvest.vn/",
+        "technologies": "Laravel 11, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 150,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Về Đậu Việt",
+                        "description": "Giới thiệu doanh nghiệp, hồ sơ năng lực."
+                    },
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục sản phẩm từ đậu nành."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Cung cấp cho bếp ăn, trường học, đại lý."
+                    },
+                    {
+                        "title": "Báo giá",
+                        "description": "Nút yêu cầu báo giá ngay đầu trang."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero có hai nút hành động: yêu cầu báo giá và xem hồ sơ năng lực."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website dịch vụ",
+        "image": "nhakhoabani.webp",
+        "title": "Website phòng khám Nha Khoa Bani",
+        "client_name": "Nha Khoa Bani",
+        "industry": "Nha khoa",
+        "excerpt": "Website phòng khám nha khoa với dịch vụ, bảng giá, tuyển dụng, đặt lịch hẹn và hai ngôn ngữ.",
+        "body": "<p>Website phòng khám nha khoa với dịch vụ, bảng giá, tuyển dụng, đặt lịch hẹn và hai ngôn ngữ Việt, Anh.</p>",
+        "website_url": "https://nhakhoabani.vn/",
+        "technologies": "Laravel 11, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 160,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Giới thiệu các dịch vụ nha khoa kèm hình minh hoạ."
+                    },
+                    {
+                        "title": "Bảng giá",
+                        "description": "Mục bảng giá dịch vụ."
+                    },
+                    {
+                        "title": "Đặt lịch",
+                        "description": "Nút đặt lịch hẹn cố định trên menu."
+                    },
+                    {
+                        "title": "Tuyển dụng",
+                        "description": "Tin tuyển dụng của phòng khám."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu cho các chương trình ưu đãi."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website dịch vụ",
+        "image": "prodescons.webp",
+        "title": "Website thiết kế và thi công nhà ở ProDesCons",
+        "client_name": "ProDesCons",
+        "industry": "Xây dựng - kiến trúc",
+        "excerpt": "Website giới thiệu quy trình thiết kế, thi công nhà ở, thư viện mẫu nhà đẹp và form nhận báo giá.",
+        "body": "<p>Website thiết kế và thi công nhà ở, dẫn dắt khách từ xem mẫu nhà đẹp đến nhận báo giá tham khảo.</p>",
+        "website_url": "https://prodescons.webappbacninh.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 170,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Giới thiệu các nhóm dịch vụ thiết kế và thi công."
+                    },
+                    {
+                        "title": "Mẫu nhà đẹp",
+                        "description": "Thư viện mẫu nhà."
+                    },
+                    {
+                        "title": "Báo giá",
+                        "description": "Trang và biểu mẫu nhận báo giá tham khảo."
+                    },
+                    {
+                        "title": "Số liệu",
+                        "description": "Dải số liệu dự án, mẫu nhà, khách hàng ngay dưới hero."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hai nút hành động ở hero: nhận báo giá và xem dự án mẫu."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "moitruongbacninh.webp",
+        "title": "Website công ty xử lý môi trường Bắc Ninh",
+        "client_name": "Công ty Cổ phần Môi trường Bắc Ninh",
+        "industry": "Môi trường",
+        "excerpt": "Website giới thiệu dịch vụ xử lý nước thải, khí thải và tư vấn pháp lý môi trường, có mục dự án, tin tức và tuyển dụng.",
+        "body": "<p>Website công ty môi trường: xử lý nước thải, khí thải và tư vấn pháp lý môi trường tại Bắc Ninh và toàn quốc.</p>",
+        "website_url": "https://moitruongbacninh.vn/",
+        "technologies": "Laravel 11, Blade, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 180,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Menu dịch vụ nhiều cấp."
+                    },
+                    {
+                        "title": "Dự án",
+                        "description": "Mục các dự án đã thực hiện."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    },
+                    {
+                        "title": "Tuyển dụng",
+                        "description": "Tin tuyển dụng của công ty."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero hai nút: khám phá dịch vụ và nhận báo giá ngay."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "fusheng.webp",
+        "title": "Website máy nén khí Fusheng Việt Nam",
+        "client_name": "Fusheng Việt Nam",
+        "industry": "Máy công nghiệp",
+        "excerpt": "Website giới thiệu sản phẩm máy nén khí Fusheng, dịch vụ và giải pháp, có ba ngôn ngữ.",
+        "body": "<p>Website giới thiệu thương hiệu máy nén khí Fusheng tại Việt Nam, hỗ trợ ba ngôn ngữ Việt, Anh, Trung.</p>",
+        "website_url": "https://www.fusheng-vietnam.vn/",
+        "technologies": "Laravel 7, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 190,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Menu sản phẩm nhiều cấp."
+                    },
+                    {
+                        "title": "Dịch vụ và giải pháp",
+                        "description": "Các mục dịch vụ, giải pháp."
+                    },
+                    {
+                        "title": "Ba ngôn ngữ",
+                        "description": "Việt, Anh, Trung."
+                    },
+                    {
+                        "title": "Liên hệ",
+                        "description": "Trang liên hệ."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Du lịch - Dịch vụ",
+        "image": "hgtrip.webp",
+        "title": "Website tour du lịch HG Trip",
+        "client_name": "HG Trip",
+        "industry": "Du lịch lữ hành",
+        "excerpt": "Website giới thiệu tour nước ngoài và trong nước, dịch vụ, blog cẩm nang và nút đặt tour.",
+        "body": "<p>Website tour du lịch: tour nước ngoài, tour trong nước, dịch vụ và blog cẩm nang, có bộ tìm hành trình và nút đặt tour.</p>",
+        "website_url": "https://hgtrip.vn/",
+        "technologies": "Laravel 13, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 200,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Tour nước ngoài và trong nước",
+                        "description": "Hai nhóm tour tách riêng."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Các dịch vụ du lịch kèm theo."
+                    },
+                    {
+                        "title": "Blog cẩm nang",
+                        "description": "Bài viết hướng dẫn du lịch."
+                    },
+                    {
+                        "title": "Tìm hành trình",
+                        "description": "Bộ tìm kiếm ngay dưới hero."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero slider theo từng điểm đến."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "kptelevator.webp",
+        "title": "Website công ty thang máy KPtech Vina",
+        "client_name": "Công ty Cổ phần KPtech Vina",
+        "industry": "Thang máy",
+        "excerpt": "Website giới thiệu thang máy gia đình, linh kiện, dịch vụ bảo trì định kỳ, dự án và tin tức.",
+        "body": "<p>Website công ty thang máy: sản phẩm, dịch vụ bảo trì định kỳ, dự án và tin tức, hotline hiển thị cố định.</p>",
+        "website_url": "https://kptelevator.vn/",
+        "technologies": "Laravel 11, Livewire 3, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 210,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Thang máy gia đình và linh kiện thang máy."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Bảo trì định kỳ, tư vấn miễn phí."
+                    },
+                    {
+                        "title": "Dự án",
+                        "description": "Mục các dự án đã lắp đặt."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu nêu rõ các dịch vụ chính và số hotline."
+                    },
+                    {
+                        "text": "Trang quản trị dùng Livewire và Blade."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "jenway.webp",
+        "title": "Website nhà sản xuất decal và tem nhãn Jenway",
+        "client_name": "Jenway Technology VN",
+        "industry": "Sản xuất công nghiệp",
+        "excerpt": "Website tiếng Anh giới thiệu năng lực thiết kế, in, gia công và lắp ráp decal, emblem cho ô tô, xe máy và điện tử.",
+        "body": "<p>Website tiếng Anh của nhà sản xuất decal, emblem và nhãn chức năng cho ô tô, xe máy, điện tử và hàng tiêu dùng.</p>",
+        "website_url": "https://jenway.com.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 220,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục decal, emblem, potting."
+                    },
+                    {
+                        "title": "Năng lực",
+                        "description": "Trang Capabilities: thiết kế, in, gia công, lắp ráp."
+                    },
+                    {
+                        "title": "Giới thiệu",
+                        "description": "Trang About Us."
+                    },
+                    {
+                        "title": "Liên hệ",
+                        "description": "Nút Contact us ngay trên menu."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Bốn điểm mạnh nhóm ngay dưới hero."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "kingda.webp",
+        "title": "Website mực in và sơn phủ công nghiệp Kingda",
+        "client_name": "Công ty TNHH Thương mại Công nghệ Kingda",
+        "industry": "Vật liệu công nghiệp",
+        "excerpt": "Website giới thiệu giải pháp mực in, sơn phủ cho ngành điện tử, có sản phẩm, tin tức và chuyển đổi ngôn ngữ.",
+        "body": "<p>Website công ty mực in và sơn phủ cho ngành công nghiệp điện tử, với sản phẩm, tin tức và chuyển đổi ngôn ngữ.</p>",
+        "website_url": "https://kingda.com.vn/",
+        "technologies": "Laravel 12, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 230,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Mực in, sơn phủ và vật liệu ứng dụng."
+                    },
+                    {
+                        "title": "Giới thiệu",
+                        "description": "Số liệu năm thành lập, kinh nghiệm, sáng chế, hệ thống ISO."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    },
+                    {
+                        "title": "Liên hệ nhanh",
+                        "description": "Nút Zalo, điện thoại, WeChat cố định."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero hai nút: xem sản phẩm và liên hệ tư vấn."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "s-star.webp",
+        "title": "Website giải pháp khí nén S-STAR",
+        "client_name": "S-STAR",
+        "industry": "Máy công nghiệp",
+        "excerpt": "Website giới thiệu máy nén khí, máy sấy khí, bộ lọc, dịch vụ, dự án và tin tức, có chuyển đổi ngôn ngữ.",
+        "body": "<p>Website giải pháp khí nén: máy nén khí, máy sấy khí, bộ lọc, lắp đặt và bảo trì cho nhà máy, khu công nghiệp.</p>",
+        "website_url": "https://s-star.com.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 240,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Máy nén khí, máy sấy khí, bộ lọc."
+                    },
+                    {
+                        "title": "Dịch vụ và dự án",
+                        "description": "Lắp đặt, bảo trì và các dự án đã làm."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    },
+                    {
+                        "title": "Chuyển ngôn ngữ",
+                        "description": "Ô chọn ngôn ngữ trên menu."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero nêu rõ các hãng chính hãng và hỗ trợ kỹ thuật."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "hanbell.webp",
+        "title": "Website máy nén khí Hanbell",
+        "client_name": "Hanbell",
+        "industry": "Máy công nghiệp",
+        "excerpt": "Website sản phẩm máy nén khí, bình chứa, phụ tùng và máy sấy khí, có giải pháp, tin tức và hai ngôn ngữ.",
+        "body": "<p>Website sản phẩm máy nén khí Hanbell: tổng hợp máy, bình chứa và phụ tùng, máy sấy khí, giải pháp, tin tức và hai ngôn ngữ. Website hiện đang đóng, ảnh chụp từ bản chạy local.</p>",
+        "website_url": "https://hanbell-vietnam.com.vn/",
+        "technologies": "Laravel 7, Bootstrap 4, Vue 2, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 250,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Máy nén khí, máy sấy khí, bình chứa và phụ tùng."
+                    },
+                    {
+                        "title": "Giải pháp",
+                        "description": "Mục giải pháp theo nhu cầu."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    },
+                    {
+                        "title": "Hai ngôn ngữ",
+                        "description": "Việt và Anh."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "truepowerenergy.webp",
+        "title": "Website bán thiết bị điện mặt trời True Power Energy",
+        "client_name": "True Power Energy",
+        "industry": "Năng lượng mặt trời",
+        "excerpt": "Website bán sản phẩm điện mặt trời với danh mục sản phẩm, giỏ hàng, tài khoản khách, chính sách bảo hành và tin tức.",
+        "body": "<p>Website bán sản phẩm điện mặt trời với danh mục sản phẩm, giỏ hàng, tài khoản khách, chính sách bảo hành và tin tức.</p>",
+        "website_url": "https://truepowerenergy.com/",
+        "technologies": "Laravel 11, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 260,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục sản phẩm, tìm kiếm."
+                    },
+                    {
+                        "title": "Giỏ hàng",
+                        "description": "Đăng nhập, đăng ký và giỏ hàng."
+                    },
+                    {
+                        "title": "Bảo hành",
+                        "description": "Trang chính sách bảo hành."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục tin tức chung."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu cùng sơ đồ hệ thống điện mặt trời hybrid."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "investgroup.webp",
+        "title": "Website tập đoàn bất động sản InvestGroup",
+        "client_name": "Công ty Cổ phần InvestGroup",
+        "industry": "Bất động sản",
+        "excerpt": "Website giới thiệu doanh nghiệp, các dự án, lĩnh vực hoạt động, tin tức và tuyển dụng, có hai ngôn ngữ.",
+        "body": "<p>Website doanh nghiệp bất động sản: giới thiệu công ty, các dự án đang triển khai, lĩnh vực hoạt động, tin tức và tuyển dụng, hai ngôn ngữ.</p>",
+        "website_url": "https://investgroup.vn/",
+        "technologies": "Laravel 11, Blade, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 270,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dự án",
+                        "description": "Trang giới thiệu từng dự án đô thị."
+                    },
+                    {
+                        "title": "Lĩnh vực hoạt động",
+                        "description": "Các mảng kinh doanh."
+                    },
+                    {
+                        "title": "Tin tức và tuyển dụng",
+                        "description": "Hai chuyên mục riêng."
+                    },
+                    {
+                        "title": "Hai ngôn ngữ",
+                        "description": "Việt và Anh."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu toàn màn hình giới thiệu dự án nổi bật."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Du lịch - Dịch vụ",
+        "image": "pinganxing.webp",
+        "title": "Website du lịch Ping An Xing",
+        "client_name": "Công ty TNHH Dịch vụ Ping An Xing",
+        "industry": "Du lịch lữ hành",
+        "excerpt": "Website đặt tour với bộ tìm tour theo điểm đến, ngày khởi hành, số ngày và số khách.",
+        "body": "<p>Website du lịch có bộ tìm tour theo điểm đến, ngày khởi hành, số ngày và số khách, cùng nút đặt tour.</p>",
+        "website_url": "https://pinganxingvn.com/",
+        "technologies": "Laravel 11, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 280,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Tour du lịch",
+                        "description": "Danh sách và trang chi tiết tour."
+                    },
+                    {
+                        "title": "Bộ tìm tour",
+                        "description": "Điểm đến, ngày khởi hành, số ngày, số khách."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Các dịch vụ du lịch."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Bộ tìm tour nằm ngay trong hero."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website dịch vụ",
+        "image": "rubyqueen.webp",
+        "title": "Website thi công nội thất Ruby Queen",
+        "client_name": "Nội thất Ruby Queen",
+        "industry": "Nội thất - thi công",
+        "excerpt": "Website giới thiệu dịch vụ thi công, cải tạo trần tường Nano, các công trình tiêu biểu và nhận tư vấn.",
+        "body": "<p>Website thi công và cải tạo trần, tường nhựa Nano, ốp tường, phào chỉ, kèm các công trình tiêu biểu và nhận tư vấn.</p>",
+        "website_url": "https://rubyqueen.vn/",
+        "technologies": "Laravel 11, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 290,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Thi công trần vách Nano và PVC, ốp tường, phào chỉ."
+                    },
+                    {
+                        "title": "Dự án tiêu biểu",
+                        "description": "Thư viện công trình có bộ lọc."
+                    },
+                    {
+                        "title": "Nhận tư vấn",
+                        "description": "Biểu mẫu để lại số điện thoại hoặc gmail."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hero hai nút: xem công trình và nhận tư vấn."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "texasland.webp",
+        "title": "Website bất động sản Texas Lands",
+        "client_name": "Công ty TNHH BĐS Texas Lands",
+        "industry": "Bất động sản",
+        "excerpt": "Website môi giới và đấu giá bất động sản tại Bắc Ninh - Bắc Giang, có dự án, dịch vụ và tin tức.",
+        "body": "<p>Website công ty bất động sản tại Bắc Ninh và Bắc Giang: môi giới, đấu giá, giới thiệu dự án, dịch vụ và tin tức.</p>",
+        "website_url": "https://texaslands.com.vn/",
+        "technologies": "Laravel 11, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 300,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dự án",
+                        "description": "Menu dự án nhiều cấp."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Các dịch vụ bất động sản."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    },
+                    {
+                        "title": "Gọi nhanh",
+                        "description": "Nút gọi ngay và liên hệ trên menu."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu cho dự án đang mở bán."
+                    },
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "truyenthongtht.webp",
+        "title": "Website giải pháp truyền thông THT Media",
+        "client_name": "THT Media",
+        "industry": "Truyền thông - quảng cáo",
+        "excerpt": "Website giới thiệu dịch vụ, dự án, báo giá và tin tức của đơn vị truyền thông THT Media.",
+        "body": "<p>Website giải pháp truyền thông chuyên nghiệp của THT Media: dịch vụ, dự án, báo giá và tin tức.</p>",
+        "website_url": "https://truyenthongtht.com/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 310,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Menu dịch vụ nhiều cấp."
+                    },
+                    {
+                        "title": "Dự án",
+                        "description": "Các dự án đã làm."
+                    },
+                    {
+                        "title": "Báo giá",
+                        "description": "Trang báo giá."
+                    },
+                    {
+                        "title": "Tư vấn",
+                        "description": "Nút nhận tư vấn ngay."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "dvtec.webp",
+        "title": "Website tổng thầu cơ điện và PCCC DVTEC",
+        "client_name": "Công ty TNHH Thương mại và Xây dựng DVTEC",
+        "industry": "Xây dựng - cơ điện",
+        "excerpt": "Website giới thiệu dịch vụ thi công PCCC, điện công nghiệp, hạ tầng kỹ thuật và HVAC, có dự án, tin tức và tuyển dụng.",
+        "body": "<p>Website tổng thầu cơ điện: thi công PCCC, điện công nghiệp, hạ tầng kỹ thuật và HVAC, có dự án, tin tức và tuyển dụng.</p>",
+        "website_url": "https://dvtec.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Bootstrap 5, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 320,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Dịch vụ",
+                        "description": "PCCC, điện công nghiệp, hạ tầng kỹ thuật, HVAC."
+                    },
+                    {
+                        "title": "Dự án",
+                        "description": "Các công trình đã thi công."
+                    },
+                    {
+                        "title": "Quy trình",
+                        "description": "Khảo sát, thi công đồng bộ, hỗ trợ hồ sơ pháp lý, bảo trì dài hạn."
+                    },
+                    {
+                        "title": "Tuyển dụng",
+                        "description": "Tin tuyển dụng của công ty."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Tìm kiếm và nút nhận tư vấn ngay trên menu."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Phần mềm",
+        "image": "congngheid.webp",
+        "title": "Website tuyển dụng và cung ứng nhân lực Công nghệ ID",
+        "client_name": "Công ty Công nghệ Thông minh ID",
+        "industry": "Nhân sự - tuyển dụng",
+        "excerpt": "Website tuyển dụng, cung ứng và quản lý nguồn nhân lực: tìm việc theo từ khoá, địa điểm, ngành nghề và mức lương, gửi nhu cầu tuyển dụng.",
+        "body": "<p>Website tuyển dụng, cung ứng và quản lý nguồn nhân lực: ứng viên tìm việc, doanh nghiệp gửi nhu cầu tuyển dụng.</p>",
+        "website_url": "https://congngheid.vn/",
+        "technologies": "Laravel 13, Filament 5, Tailwind CSS 4, Alpine.js, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 330,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Tìm việc",
+                        "description": "Tìm theo từ khoá, địa điểm, ngành nghề và mức lương."
+                    },
+                    {
+                        "title": "Việc làm",
+                        "description": "Danh sách việc làm."
+                    },
+                    {
+                        "title": "Lĩnh vực",
+                        "description": "Các nhóm ngành tuyển dụng."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Hai nút ở hero: tìm việc ngay và gửi nhu cầu tuyển dụng."
+                    },
+                    {
+                        "text": "Trang quản trị Filament để chủ website tự cập nhật nội dung."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "ekokemika.webp",
+        "title": "Website bán hàng Ekokemika",
+        "client_name": "Ekokemika Việt Nam",
+        "industry": "Hoá chất chăm sóc xe",
+        "excerpt": "Website bán sản phẩm hoá chất, có danh mục sản phẩm, giỏ hàng, tài khoản, đại lý và tin tức.",
+        "body": "<p>Website bán sản phẩm hoá chất chăm sóc xe, có danh mục sản phẩm, giỏ hàng, tài khoản, mục đại lý và tin tức. Website hiện chưa có tên miền hoạt động, ảnh chụp từ bản chạy local.</p>",
+        "website_url": null,
+        "technologies": "Laravel 11, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 340,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục sản phẩm và trang chi tiết."
+                    },
+                    {
+                        "title": "Giỏ hàng và tài khoản",
+                        "description": "Đăng ký, đăng nhập, đặt hàng."
+                    },
+                    {
+                        "title": "Đại lý",
+                        "description": "Mục đăng ký đại lý."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "vestonkhuongduy.webp",
+        "title": "Website may đo Veston Khương Duy",
+        "client_name": "Veston Khương Duy",
+        "industry": "Thời trang may đo",
+        "excerpt": "Website giới thiệu thương hiệu veston may đo, sản phẩm, dịch vụ và tin tức.",
+        "body": "<p>Website thương hiệu veston may đo Khương Duy: giới thiệu, sản phẩm, dịch vụ và tin tức.</p>",
+        "website_url": "https://vestonkhuongduy.com/",
+        "technologies": "Laravel 11, Livewire 3, Blade, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 350,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục bộ vest và phụ kiện."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Các dịch vụ may đo."
+                    },
+                    {
+                        "title": "Về chúng tôi",
+                        "description": "Giới thiệu thương hiệu."
+                    },
+                    {
+                        "title": "Tin tức",
+                        "description": "Chuyên mục bài viết."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu hình bộ vest ngay trang chủ."
+                    },
+                    {
+                        "text": "Trang quản trị dùng Livewire và Blade."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website bán hàng",
+        "image": "baoholaodongminhphu.webp",
+        "title": "Website bán văn phòng phẩm và bảo hộ lao động Minh Phú",
+        "client_name": "Công ty TNHH Thương mại Minh Phú Bắc Ninh",
+        "industry": "Văn phòng phẩm - bảo hộ lao động",
+        "excerpt": "Website bán sỉ lẻ văn phòng phẩm và đồ bảo hộ lao động, có tìm kiếm, giỏ hàng, tài khoản khách và hàng trăm sản phẩm.",
+        "body": "<p>Website bán sỉ và lẻ văn phòng phẩm, đồ bảo hộ lao động và vật tư, có tìm kiếm, giỏ hàng, tài khoản khách và hàng trăm sản phẩm.</p>",
+        "website_url": "https://baoholaodongminhphu.com/",
+        "technologies": "Laravel 11, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 360,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Danh mục văn phòng phẩm, bảo hộ lao động, vật tư."
+                    },
+                    {
+                        "title": "Tìm kiếm",
+                        "description": "Ô tìm kiếm ngay trên đầu trang."
+                    },
+                    {
+                        "title": "Giỏ hàng và tài khoản",
+                        "description": "Đăng nhập, giỏ hàng, đặt hàng."
+                    },
+                    {
+                        "title": "Kho hàng",
+                        "description": "Hiển thị địa chỉ kho và hotline."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Banner trình chiếu cùng khối sản phẩm được tìm nhiều."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Website Doanh nghiệp",
+        "image": "atlascopco.webp",
+        "title": "Website máy nén khí Atlas Copco",
+        "client_name": "Atlas Copco Việt Nam",
+        "industry": "Máy công nghiệp",
+        "excerpt": "Website giới thiệu máy nén khí, máy sấy khí, lọc khí, giải pháp, dịch vụ và linh kiện, có hai ngôn ngữ.",
+        "body": "<p>Website giới thiệu máy nén khí, máy sấy khí, lọc khí, giải pháp, dịch vụ và linh kiện Atlas Copco, có hai ngôn ngữ. Website hiện đang đóng, ảnh chụp từ bản chạy local.</p>",
+        "website_url": "https://atlascopco-vietnam.com/",
+        "technologies": "Laravel 7, Bootstrap 4, Vue 2, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 370,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Sản phẩm",
+                        "description": "Máy nén khí, máy sấy khí, lọc khí."
+                    },
+                    {
+                        "title": "Dịch vụ",
+                        "description": "Gói dịch vụ kiểm tra máy nén khí."
+                    },
+                    {
+                        "title": "Linh kiện",
+                        "description": "Mục phân biệt linh kiện chính hãng."
+                    },
+                    {
+                        "title": "Sự kiện",
+                        "description": "Mục sự kiện nổi bật."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Trang quản trị viết riêng bằng Laravel Blade, tách khỏi giao diện khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Phần mềm quản lý",
+        "image": "erp-tht-media.webp",
+        "title": "Hệ thống ERP nội bộ ERP THT Media",
+        "client_name": "THT Media",
+        "industry": "Quản lý doanh nghiệp truyền thông",
+        "excerpt": "Phần mềm quản lý nội bộ cho công ty truyền thông: khách hàng, báo giá, hợp đồng, công việc, lịch quay và thu chi trên một hệ thống.",
+        "body": "<p>Phần mềm quản lý nội bộ của một công ty truyền thông, gom các việc hàng ngày vào một hệ thống: từ chăm sóc khách hàng, báo giá, hợp đồng đến giao job, theo dõi tiến độ, lịch quay và sổ thu chi.</p>",
+        "website_url": null,
+        "technologies": "Laravel 13, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 380,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Bán hàng",
+                        "description": "Khách hàng, việc cần liên hệ lại, báo giá, hợp đồng, đề nghị thanh toán, gia hạn."
+                    },
+                    {
+                        "title": "Công việc",
+                        "description": "Job, tiến độ, lịch, timeline, đối tác, ngày lễ, phòng quay và thiết bị."
+                    },
+                    {
+                        "title": "Nhân sự",
+                        "description": "Đơn nghỉ phép."
+                    },
+                    {
+                        "title": "Tài chính",
+                        "description": "Sổ thu chi, dòng tiền 6 tháng gần nhất."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Bảng điều khiển hiển thị thu trong tháng, khách đang nợ, báo giá đang mở, hợp đồng đang thực hiện và job đang mở."
+                    },
+                    {
+                        "text": "Tìm nhanh khách hàng, báo giá, hợp đồng, job bằng một ô tìm kiếm."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Phần mềm quản lý",
+        "image": "erp-cnetpos.webp",
+        "title": "Hệ thống ERP/CRM CNETPOS",
+        "client_name": "CNETPOS",
+        "industry": "Quản lý bán hàng, kho và kỹ thuật",
+        "excerpt": "Hệ thống quản lý phiếu việc, khách hàng, báo giá, bán hàng, kho và tiền cho đội kỹ thuật và kinh doanh, giao diện React dùng shadcn/ui.",
+        "body": "<p>Hệ thống ERP/CRM của CNETPOS gồm giao diện web viết bằng React với shadcn/ui, gọi API Laravel. Hệ thống quản lý phiếu việc kỹ thuật, khách hàng, báo giá, đơn bán, kho, đối chiếu tiền và theo dõi công nợ.</p>",
+        "website_url": null,
+        "technologies": "React 19, TanStack Router, TanStack Query, shadcn/ui, Tailwind CSS, Laravel 12 API, MySQL",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 390,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Công việc",
+                        "description": "Phiếu việc, điều phối, cần duyệt, yêu cầu hỗ trợ, thiết bị và tem QR."
+                    },
+                    {
+                        "title": "Bán hàng",
+                        "description": "Khách hàng, lead, báo giá, đơn bán."
+                    },
+                    {
+                        "title": "Kho",
+                        "description": "Tồn kho, yêu cầu lấy hàng, phiếu nhập kho, chuyển kho, kiểm kê, hàng thu hồi."
+                    },
+                    {
+                        "title": "Tiền",
+                        "description": "Tiền mặt chưa xác nhận nộp, đối chiếu chuyển khoản, công nợ quá hạn."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Dashboard theo kỳ báo cáo: doanh thu, đã thu, khách đang nợ và các việc cần xử lý trong ngày."
+                    },
+                    {
+                        "text": "API Laravel dùng chung cho web, PWA và ứng dụng di động."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Landing Page",
+        "image": "landing-fresh-air.webp",
+        "title": "Landing page máy lọc không khí mini Fresh Air",
+        "client_name": "Nhất Quán Gia",
+        "industry": "Thương mại - gia dụng",
+        "excerpt": "Landing page bán máy lọc không khí mini để bàn: giá ưu đãi, voucher, combo quà tặng, thông số kỹ thuật, đánh giá khách hàng và form đăng ký tư vấn.",
+        "body": "<p>Landing page một sản phẩm cho Nhất Quán Gia, dẫn khách đi từ lợi ích (lọc bụi mịn, khử mùi, vận hành êm, nhỏ gọn) đến giá ưu đãi và đặt mua.</p>",
+        "website_url": "https://nhatquangia.io.vn/may-loc-khong-khi-de-ban-fresh-air",
+        "technologies": "Laravel, Swiper",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 400,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Hero và thanh mua hàng cố định",
+                        "description": "Thông điệp chính, các lợi ích nổi bật, giá gốc, giá giảm và nút mua luôn hiện khi cuộn trang."
+                    },
+                    {
+                        "title": "Thông số và hình ảnh thực tế",
+                        "description": "Bộ ảnh sản phẩm, thông số kỹ thuật, cơ chế lọc HEPA kết hợp than hoạt tính."
+                    },
+                    {
+                        "title": "Ưu đãi",
+                        "description": "Voucher, combo quà tặng kèm, hình thức thanh toán và mua lẻ lõi lọc."
+                    },
+                    {
+                        "title": "Đánh giá và đăng ký tư vấn",
+                        "description": "Đánh giá khách hàng, lý do chọn thương hiệu và form đăng ký tư vấn miễn phí."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Một trang duy nhất, nội dung sắp theo hành trình quyết định mua."
+                    },
+                    {
+                        "text": "Thanh mua hàng cố định giữ nút đặt mua trong tầm mắt."
+                    },
+                    {
+                        "text": "Form đăng ký tư vấn để thu thông tin khách."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Landing Page",
+        "image": "landing-ponpon.webp",
+        "title": "Landing page sữa tắm PONPON hương hoa hồng",
+        "client_name": "Nhất Quán Gia",
+        "industry": "Mỹ phẩm - chăm sóc cơ thể",
+        "excerpt": "Landing page sữa tắm PONPON 850ml: công dụng, thành phần nổi bật, hướng dẫn sử dụng, đánh giá, hỏi đáp và giỏ hàng đặt mua ngay trên trang.",
+        "body": "<p>Landing page sản phẩm sữa tắm PONPON cho Nhất Quán Gia, giao diện tông hồng theo nhận diện sản phẩm, có giỏ hàng và đặt mua ngay trên trang.</p>",
+        "website_url": "https://nhatquangia.io.vn/sua-tam-ponpon",
+        "technologies": "Laravel, Swiper",
+        "project_status": "completed",
+        "is_featured": true,
+        "sort_order": 410,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Hero và giá ưu đãi",
+                        "description": "Thông điệp sản phẩm, giá gốc, mức giảm và nút đặt mua."
+                    },
+                    {
+                        "title": "Công dụng và thành phần",
+                        "description": "Ba điều làm nên sản phẩm, danh sách thành phần nổi bật và hình ảnh thực tế."
+                    },
+                    {
+                        "title": "Hướng dẫn, đánh giá, hỏi đáp",
+                        "description": "Cách dùng, thông tin sản phẩm, khách hàng nói gì và câu hỏi thường gặp."
+                    },
+                    {
+                        "title": "Đặt hàng",
+                        "description": "Giỏ hàng và màn hình xác nhận đã nhận đơn ngay trên trang."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Màu sắc và kiểu chữ bám theo bao bì sản phẩm."
+                    },
+                    {
+                        "text": "Đặt hàng ngay trên trang, không chuyển sang trang khác."
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "category": "Landing Page",
+        "image": "landing-crest-3d-white.webp",
+        "title": "Landing page kem đánh răng Crest 3D White Brilliance",
+        "client_name": "Nhất Quán Gia",
+        "industry": "Chăm sóc răng miệng",
+        "excerpt": "Landing page bán kem đánh răng Crest 3D White Brilliance: ba phiên bản màu, lộ trình 5 ngày, so sánh, đánh giá, gói 3 hộp và form đặt hàng COD. Giao diện đã xong, phần backend đang làm.",
+        "body": "<p>Landing page một sản phẩm cho Nhất Quán Gia, dựng theo theme template với hiệu ứng cuộn mượt (Lenis, GSAP). <strong>Trạng thái:</strong> phần giao diện đã hoàn thiện; backend nhận đơn chưa xong nên form đặt hàng chưa kết nối.</p>",
+        "website_url": null,
+        "technologies": "HTML, CSS, JavaScript, GSAP, ScrollTrigger, Lenis",
+        "project_status": "in_progress",
+        "is_featured": true,
+        "sort_order": 420,
+        "details": {
+            "scope": {
+                "items": [
+                    {
+                        "title": "Hero và nỗi đau khách hàng",
+                        "description": "Thông điệp chính, bốn vấn đề răng miệng thường gặp."
+                    },
+                    {
+                        "title": "Ba phiên bản màu",
+                        "description": "Xanh dương, tím, xanh lá, mỗi bản có mô tả riêng."
+                    },
+                    {
+                        "title": "Công nghệ, lộ trình 5 ngày, so sánh",
+                        "description": "Giải thích công nghệ làm sạch, lộ trình thay đổi theo ngày và bảng so sánh."
+                    },
+                    {
+                        "title": "Đánh giá, bảng giá, đặt hàng",
+                        "description": "Đánh giá khách hàng, gói 3 hộp tiết kiệm, form đặt hàng thanh toán khi nhận hàng và câu hỏi thường gặp."
+                    }
+                ]
+            },
+            "solution": {
+                "items": [
+                    {
+                        "text": "Giao diện tách module, form gửi đến /api/orders để nối backend."
+                    },
+                    {
+                        "text": "Backend nhận đơn là phần còn lại, chưa kết nối."
+                    }
+                ]
+            }
+        }
+    }
+]
